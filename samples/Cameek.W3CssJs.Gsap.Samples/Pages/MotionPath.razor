@@ -1,0 +1,33 @@
+@page "/motion-path"
+@using Microsoft.JSInterop
+@inject IJSRuntime JS
+
+<PageTitle>Motion path · GSAP samples</PageTitle>
+<h1>Follow a motion path</h1>
+<p>Scrub along the Bézier curve. MotionPathPlugin calculates the position and the heading of the arrow at each point.</p>
+
+<section class="demo" aria-label="Motion path preview">
+    <div class="stage path-stage">
+        <svg viewBox="0 0 460 175" role="img" aria-label="Arrow following an S-shaped path">
+            <g transform="translate(22 88)">
+                <path @ref="path" d="M0 0 C85 -95 130 -95 205 0 S335 95 415 0" class="curve" />
+                <g @ref="arrow" data-arrow>
+                    <path d="M12 0 L-8 8 L-5 0 L-8 -8 Z" class="arrow" />
+                </g>
+            </g>
+        </svg>
+    </div>
+    <div class="controls">
+        <label for="progress">Path progress · @progress%</label>
+        <input id="progress" type="range" min="0" max="100" @bind="progress"
+               @bind:event="oninput" @bind:after="Scrub" disabled="@(!RendererInfo.IsInteractive)" />
+    </div>
+</section>
+
+@code {
+    private ElementReference path;
+    private ElementReference arrow;
+    private int progress;
+
+    private async Task Scrub() => await JS.InvokeVoidAsync("gsapSamples.scrubPath", path, arrow, progress);
+}

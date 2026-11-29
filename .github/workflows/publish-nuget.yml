@@ -7,7 +7,7 @@ on:
 
 jobs:
   publish:
-    name: 🚀 Build & publish Gsap
+    name: 🚀 Build & publish GSAP
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -32,20 +32,23 @@ jobs:
           fi
 
       - name: ♻️ Restore dependencies
-        run: dotnet restore Cameek.W3CssJs.Gsap/Cameek.W3CssJs.Gsap.csproj
+        working-directory: Cameek.W3CssJs.Gsap
+        run: dotnet restore Cameek.W3CssJs.Gsap.csproj
 
       - name: 🔨 Build package
+        working-directory: Cameek.W3CssJs.Gsap
         run: >-
           dotnet build
           --configuration Release
-          Cameek.W3CssJs.Gsap/Cameek.W3CssJs.Gsap.csproj
+          Cameek.W3CssJs.Gsap.csproj
 
       - name: 📦 Pack NuGet package
+        working-directory: Cameek.W3CssJs.Gsap
         run: >-
           dotnet pack
           --configuration Release
-          Cameek.W3CssJs.Gsap/Cameek.W3CssJs.Gsap.csproj
-          --output ./nuget-packages
+          Cameek.W3CssJs.Gsap.csproj
+          --output ../nuget-packages
 
       - name: 🔑 Sign in to NuGet.org
         uses: NuGet/login@v1

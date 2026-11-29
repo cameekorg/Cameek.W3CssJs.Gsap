@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Cameek.W3CssJs.Gsap/Cameek.W3CssJs.Gsap.csproj" />
+  <Folder Name="/samples/">
+    <Project Path="samples/Cameek.W3CssJs.Gsap.Samples/Cameek.W3CssJs.Gsap.Samples.csproj" />
+    <Project Path="samples/Cameek.W3CssJs.Gsap.Samples.WebAssembly/Cameek.W3CssJs.Gsap.Samples.WebAssembly.csproj" />
+    <Project Path="samples/Cameek.W3CssJs.Gsap.Samples.WebServer/Cameek.W3CssJs.Gsap.Samples.WebServer.csproj" />
+  </Folder>
+</Solution>

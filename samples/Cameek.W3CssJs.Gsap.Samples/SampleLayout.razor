@@ -1,0 +1,22 @@
+@inherits LayoutComponentBase
+
+<a class="skip-link" href="#example">Skip to example</a>
+<header class="site-header">
+    <div class="site-bar">
+        <a class="site-name" href="./">GSAP samples</a>
+        <span>@HostingModel</span>
+    </div>
+</header>
+<div class="site-shell">
+    <nav class="site-nav" aria-label="Examples">
+        <NavLink href="" Match="NavLinkMatch.All">Tween</NavLink>
+        <NavLink href="timeline">Timeline</NavLink>
+        <NavLink href="motion-path">Motion path</NavLink>
+    </nav>
+    <main id="example" tabindex="-1">@Body</main>
+</div>
+
+@code {
+    [CascadingParameter(Name = "HostingModel")]
+    public string HostingModel { get; set; } = string.Empty;
+}

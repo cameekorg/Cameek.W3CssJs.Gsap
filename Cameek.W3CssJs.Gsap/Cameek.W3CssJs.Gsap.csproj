@@ -16,6 +16,7 @@
         <Description>Static Razor Class Library with GSAP (GreenSock Animation Platform) assets for use in Blazor WebAssembly and Blazor Server apps.</Description>
         <PackageTags>blazor;gsap;greensock;animation;razor-class-library;webassets</PackageTags>
         <PackageLicenseFile>staticwebassets/LICENSE-gsap.txt</PackageLicenseFile>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
         <RepositoryUrl>https://github.com/cameekorg/Cameek.W3CssJs.Gsap</RepositoryUrl>
         <PackageProjectUrl>https://github.com/cameekorg/Cameek.W3CssJs.Gsap</PackageProjectUrl>
         <IncludeSymbols>true</IncludeSymbols>
@@ -23,6 +24,8 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <Content Remove="global.json" />
+        <None Update="README.md" Pack="true" PackagePath="/" />
         <SupportedPlatform Include="browser"/>
     </ItemGroup>
 

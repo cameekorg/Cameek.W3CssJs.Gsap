@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Cameek.W3CssJs.Gsap/Cameek.W3CssJs.Gsap.csproj" />
+    <ProjectReference Include="../Cameek.W3CssJs.Gsap.Samples/Cameek.W3CssJs.Gsap.Samples.csproj" />
+  </ItemGroup>
+</Project>

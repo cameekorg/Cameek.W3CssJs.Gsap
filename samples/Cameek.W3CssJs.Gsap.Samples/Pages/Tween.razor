@@ -1,0 +1,34 @@
+@page "/"
+@page "/test-animated-box"
+@using Microsoft.JSInterop
+@inject IJSRuntime JS
+
+<PageTitle>Tween · GSAP samples</PageTitle>
+<h1>Animate a box</h1>
+<p>Choose an easing curve and play the same movement again. Each tween travels the same distance in the same time.</p>
+
+<section class="demo" aria-label="Tween preview">
+    <div class="stage">
+        <div class="track" @ref="track">
+            <div class="box" @ref="box" aria-hidden="true"><span></span></div>
+        </div>
+    </div>
+    <div class="controls">
+        <label>Easing
+            <select disabled="@(!RendererInfo.IsInteractive)" @bind="ease">
+                <option value="none">Linear</option>
+                <option value="power2.out">Ease out</option>
+                <option value="bounce.out">Bounce out</option>
+            </select>
+        </label>
+        <button @onclick="Play" disabled="@(!RendererInfo.IsInteractive)">Play tween</button>
+    </div>
+</section>
+
+@code {
+    private ElementReference track;
+    private ElementReference box;
+    private string ease = "power2.out";
+
+    private async Task Play() => await JS.InvokeVoidAsync("gsapSamples.playTween", track, box, ease);
+}

@@ -1,0 +1,32 @@
+@page "/timeline"
+@using Microsoft.JSInterop
+@inject IJSRuntime JS
+
+<PageTitle>Timeline · GSAP samples</PageTitle>
+<h1>Sequence a timeline</h1>
+<p>A GSAP timeline schedules three movements. Change the gap to see one tile start while the previous tile is still moving.</p>
+
+<section class="demo" aria-label="Timeline preview">
+    <div class="stage sequence" @ref="stage">
+        <span class="tile" data-beat>A</span>
+        <span class="tile" data-beat>B</span>
+        <span class="tile" data-beat>C</span>
+    </div>
+    <div class="controls">
+        <label>Start interval
+            <select disabled="@(!RendererInfo.IsInteractive)" @bind="interval">
+                <option value="0">Together</option>
+                <option value="150">150 milliseconds</option>
+                <option value="400">400 milliseconds</option>
+            </select>
+        </label>
+        <button @onclick="Play" disabled="@(!RendererInfo.IsInteractive)">Play timeline</button>
+    </div>
+</section>
+
+@code {
+    private ElementReference stage;
+    private int interval = 150;
+
+    private async Task Play() => await JS.InvokeVoidAsync("gsapSamples.playTimeline", stage, interval);
+}

@@ -5,6 +5,35 @@
 
 **Cameek.W3CssJs.Gsap** is a Razor Class Library (RCL) providing static assets (JavaScript) for [GSAP (GreenSock Animation Platform)](https://greensock.com/gsap/). It facilitates easy integration of powerful animation capabilities into Blazor WebAssembly and Blazor Server applications.
 
+## Run the samples
+
+Open [Cameek.W3CssJs.Gsap.slnx](Cameek.W3CssJs.Gsap.slnx) with the .NET 10 SDK.
+The [.NET 8 library](Cameek.W3CssJs.Gsap/) provides the package assets. Both hosts use the
+[same Razor sample pages](samples/Cameek.W3CssJs.Gsap.Samples/Pages/). Tween an element, play a timeline, or animate along a motion path.
+
+| Host | Project directory | Local address |
+| --- | --- | --- |
+| Interactive Blazor Server | [WebServer](samples/Cameek.W3CssJs.Gsap.Samples.WebServer/) | `http://localhost:5090` |
+| Standalone WebAssembly PWA | [WebAssembly](samples/Cameek.W3CssJs.Gsap.Samples.WebAssembly/) | `http://localhost:5124` |
+
+In either host directory run `dotnet run --configuration Release`, or `dotnet watch`
+for Hot Reload. Run67’s **Run** and **Run & Watch** favorites run the same commands.
+[Run67 project actions](.run67/README.md)
+
+To try the PWA offline, publish from the repository root:
+
+```sh
+dotnet publish samples/Cameek.W3CssJs.Gsap.Samples.WebAssembly -c Release -o artifacts/wasm
+```
+
+Serve `artifacts/wasm/wwwroot/` on localhost or HTTPS with an `index.html` fallback.
+Visit once online, wait for service worker activation, then disconnect and reload a
+sample page. The [WebAssembly Dockerfile](samples/Cameek.W3CssJs.Gsap.Samples.WebAssembly/Dockerfile)
+includes this routing setup. Build either host’s Dockerfile with the repository root as its context.
+
+To pack the library with its .NET 8 SDK, run `bash .scripts/pack-library.sh`
+from the repository root. Packages are written to `artifacts/nuget/`.
+
 ---
 
 ## ✨ Features
@@ -23,13 +52,13 @@
 Install from NuGet:
 
 ```bash
-dotnet add package Cameek.W3CssJs.Gsap --version 3.15.1
+dotnet add package Cameek.W3CssJs.Gsap --version 3.16.0
 ```
 
 Or reference directly in your `.csproj`:
 
 ```xml
-<PackageReference Include="Cameek.W3CssJs.Gsap" Version="3.15.1" />
+<PackageReference Include="Cameek.W3CssJs.Gsap" Version="3.16.0" />
 ```
 
 ---
