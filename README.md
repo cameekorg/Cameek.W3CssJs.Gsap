@@ -1,14 +1,14 @@
 ﻿# Cameek.W3CssJs.Gsap
 
 ![NuGet](https://img.shields.io/nuget/v/Cameek.W3CssJs.Gsap?label=NuGet\&logo=nuget)
-![.NET](https://img.shields.io/badge/.NET-8.0-blue?logo=dotnet)
+![.NET](https://img.shields.io/badge/.NET-10.0-blue?logo=dotnet)
 
 **Cameek.W3CssJs.Gsap** is a Razor Class Library (RCL) providing static assets (JavaScript) for [GSAP (GreenSock Animation Platform)](https://greensock.com/gsap/). It facilitates easy integration of powerful animation capabilities into Blazor WebAssembly and Blazor Server applications.
 
 ## Run the samples
 
 Open [Cameek.W3CssJs.Gsap.slnx](Cameek.W3CssJs.Gsap.slnx) with the .NET 10 SDK.
-The [.NET 8 library](Cameek.W3CssJs.Gsap/) provides the package assets. Both hosts use the
+The [.NET 10 library](Cameek.W3CssJs.Gsap/) provides the package assets. Both hosts use the
 [same Razor sample pages](samples/Cameek.W3CssJs.Gsap.Samples/Pages/). Tween an element, play a timeline, or animate along a motion path.
 
 | Host | Project directory | Local address |
@@ -31,7 +31,7 @@ Visit once online, wait for service worker activation, then disconnect and reloa
 sample page. The [WebAssembly Dockerfile](samples/Cameek.W3CssJs.Gsap.Samples.WebAssembly/Dockerfile)
 includes this routing setup. Build either host’s Dockerfile with the repository root as its context.
 
-To pack the library with its .NET 8 SDK, run `bash .scripts/pack-library.sh`
+To pack the library with its .NET 10 SDK, run `bash .scripts/pack-library.sh`
 from the repository root. Packages are written to `artifacts/nuget/`.
 
 ## Private container images
@@ -65,13 +65,13 @@ Sign in to GHCR with package read access to pull them. [Image workflow](.github/
 Install from NuGet:
 
 ```bash
-dotnet add package Cameek.W3CssJs.Gsap --version 3.16.2
+dotnet add package Cameek.W3CssJs.Gsap --version 3.16.3
 ```
 
 Or reference directly in your `.csproj`:
 
 ```xml
-<PackageReference Include="Cameek.W3CssJs.Gsap" Version="3.16.2" />
+<PackageReference Include="Cameek.W3CssJs.Gsap" Version="3.16.3" />
 ```
 
 ---
