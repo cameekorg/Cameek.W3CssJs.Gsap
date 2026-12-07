@@ -8,4 +8,6 @@ Load the entry point in your root Razor document or in `wwwroot/index.html` for 
 <script src="_content/Cameek.W3CssJs.Gsap/js/gsap.min.js"></script>
 ```
 
-The bundled upstream license is available at `_content/Cameek.W3CssJs.Gsap/LICENSE-gsap.txt`. The repository includes interactive examples for Blazor Server and an offline-capable standalone WebAssembly app. [Source and samples](https://github.com/cameekorg/Cameek.W3CssJs.Gsap)
+The Cameek wrapper uses the MIT license included at `LICENSE` in this package. The bundled GSAP scripts and source maps use the GSAP Standard No Charge License, available at `_content/Cameek.W3CssJs.Gsap/LICENSE-gsap.txt`. [GSAP license](https://gsap.com/standard-license/)
+
+The repository includes interactive examples for Blazor Server and an offline-capable standalone WebAssembly app. [Source and samples](https://github.com/cameekorg/Cameek.W3CssJs.Gsap)

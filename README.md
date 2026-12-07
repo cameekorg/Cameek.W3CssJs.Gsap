@@ -177,9 +177,9 @@ No npm installation or CDN connection is required by consuming applications.
 
 ## 📄 License
 
-The bundled GSAP assets use GSAP's [Standard No Charge License](https://gsap.com/standard-license/),
-not the MIT license. The package includes its text at
-`_content/Cameek.W3CssJs.Gsap/LICENSE-gsap.txt` and as the NuGet package license.
+The Cameek wrapper, samples and supporting code use the MIT license. The NuGet package includes it at `LICENSE`. [Cameek license](LICENSE)
+
+The bundled GSAP scripts and source maps use the GSAP Standard No Charge License. NuGet displays this upstream license, and applications serve a copy at `_content/Cameek.W3CssJs.Gsap/LICENSE-gsap.txt`. [GSAP license](https://gsap.com/standard-license/)
 
 ---
 

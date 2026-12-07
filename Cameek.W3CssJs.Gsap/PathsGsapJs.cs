@@ -7,6 +7,12 @@ namespace Cameek.W3CssJs.Gsap;
 [SuppressMessage("ReSharper", "UnusedMember.Global")]
 public class PathsGsapJs
 {
+    /// <summary>Path to the bundled GSAP core script.</summary>
+    public static string GsapMinJs => "_content/Cameek.W3CssJs.Gsap/js/gsap.min.js";
+
+    /// <summary>Path to the upstream GSAP Standard No Charge License.</summary>
+    public static string GsapLicense => "_content/Cameek.W3CssJs.Gsap/LICENSE-gsap.txt";
+
     /// <summary>
     /// Main CSS file for PrismJS syntax highlighting
     /// <code>_content/Cameek.W3CssJs.PrismJs/css/prism.min.css</code>

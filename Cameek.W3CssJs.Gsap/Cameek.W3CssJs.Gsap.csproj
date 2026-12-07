@@ -25,6 +25,7 @@
     <ItemGroup>
         <Content Remove="global.json" />
         <None Update="README.md" Pack="true" PackagePath="/" />
+        <None Include="../LICENSE" Pack="true" PackagePath="/" />
         <SupportedPlatform Include="browser"/>
     </ItemGroup>
 
